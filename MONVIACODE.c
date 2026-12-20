@@ -1,19 +1,33 @@
 #include  <stdio.h>
 
 int main(){
-	long pemasukan, budget, sisaBudget;
-	int jumlahHari, hariIni, sisaHari;
-	
-	long riwayar[100];
-	int kategoriRiwayat[100];
-	int jumlahRiwayat=0;
-	
-	long totalKategori[3]={0, 0, 0};
-	long totalPengeluaran=0;
-	
-	long nominal;
-	int kategori;
+	int pemasukan, budget, sisaBudget;
+    int nominal, kategori, lagi;
+    int primer = 0, sekunder = 0, tersier = 0;
+    int totalPengeluaran = 0;
+    int batasWarning;
+
+    // OPENING
+    printf("\n");
 	
 	printf("====MONVIA: Si Pengelola Keuangan===\n");
-	
+	printf("========================================\n");
+    printf("              MONEY MATE                \n");
+    printf("========================================\n");
+    printf("          YOUR MONEY, YOUR RULES!       \n");
+    printf("----------------------------------------\n");
+    printf("       Manage your money wisely.        \n");
+    printf("----------------------------------------\n");
+    printf("\n");
+    printf(" Welcome to your monthly financial\n");
+    printf(" journey!\n");
+    printf("\n");
+    printf(" Uangmu punya tujuan. Yuk, atur\n");
+    printf(" pengeluaranmu dengan lebih bijak.\n");
+    printf("\n");
+
+	printf("========================================\n");
+    printf("       MONTHLY FINANCIAL CHECK-IN       \n");
+    printf("========================================\n\n");
+
 }

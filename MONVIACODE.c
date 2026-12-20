@@ -30,4 +30,4 @@ int main(){
     printf("       MONTHLY FINANCIAL CHECK-IN       \n");
     printf("========================================\n\n");
 
-}
+

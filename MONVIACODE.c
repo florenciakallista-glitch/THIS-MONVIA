@@ -30,4 +30,23 @@ int main(){
     printf("       MONTHLY FINANCIAL CHECK-IN       \n");
     printf("========================================\n\n");
 
+	printf("Tentukan bugdet bulan ini (Rp) : "); 
+	scanf("%d", &budget);
+
+	printf("Total  pemasukan bulan ini (Rp): ");
+	scanf("%d", &budget);
+
+	while (budget > pemasukan || budget <=0){
+		printf("Maaf, Tidak valid!\n");
+		printf("Budget harus lebih dari 0 dan tidk boleh melebihi pemasukkan.\n");
+		printf("Masukkan kembali budget Anda(Rp): ");
+		scanf("%d", &budget);
+	}
+	sisaBudget = budget;
+	batasWarning=budget * 80/100;
+
+	printf("\nBudget berhasil ditentukan!\n");
+	printf("Batas warning: Rp%d(80%%dari budget)\n", batasWarning);
+	printf("Saatnya mengatur pengeluaranmu.\n");
+
 }
